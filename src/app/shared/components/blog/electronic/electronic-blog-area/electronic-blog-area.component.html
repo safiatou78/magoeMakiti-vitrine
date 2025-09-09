@@ -1,0 +1,38 @@
+<section class="tp-blog-area pt-50 pb-75">
+  <div class="container">
+     <div class="row align-items-end">
+        <div class="col-xl-4 col-md-6">
+           <div class="tp-section-title-wrapper mb-50">
+              <h3 class="tp-section-title">Derniéres Nouvelles
+              </h3>
+           </div>
+        </div>
+        <div class="col-xl-8 col-md-6">
+           <div class="tp-blog-more-wrapper d-flex justify-content-md-end">
+              <div class="tp-blog-more mb-50 text-md-end">
+                 <a [routerLink]="['/pages/blog']" class="tp-btn tp-btn-2 tp-btn-blue">Voir Plus..
+                    <svg width="17" height="14" viewBox="0 0 17 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                       <path d="M16 6.99976L1 6.99976" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                       <path d="M9.9502 0.975414L16.0002 6.99941L9.9502 13.0244" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                 </a>
+                 <span class="tp-blog-more-border"></span>
+              </div>
+           </div>
+        </div>
+     </div>
+     <div class="row">
+        <div class="col-xl-12">
+           <div class="tp-blog-main-slider">
+              <div class="tp-blog-main-slider-active swiper-container">
+                 <div class="swiper-wrapper">
+                    <div *ngFor="let item of blog_items" class="swiper-slide">
+                       <app-blog-item [blog]="item"></app-blog-item>
+                    </div>
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+  </div>
+</section>
