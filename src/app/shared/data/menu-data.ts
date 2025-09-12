@@ -6,33 +6,8 @@ export const menu_data:IMenuItem[] = [
     id:1,
     link:'/home/electronic',
     title:'Home',
-    mega_menu:true,
-    home_pages:[
-      {
-        id:1,
-        title:'Electronics',
-        img:'/assets/img/menu/menu-home-1.jpg',
-        link:'/home/electronic'
-      },
-      {
-        id:2,
-        title:'Fashion',
-        img:'/assets/img/menu/menu-home-2.jpg',
-        link:'/home/fashion'
-      },
-      {
-        id:3,
-        title:'Beauty',
-        img:'/assets/img/menu/menu-home-3.jpg',
-        link:'/home/beauty'
-      },
-      {
-        id:4,
-        title:'Jewelry',
-        img:'/assets/img/menu/menu-home-4.jpg',
-        link:'/home/jewelry'
-      },
-    ]
+    mega_menu:false,
+    
   },
   {
     id:2,
@@ -170,32 +145,7 @@ export const mobile_menu:IMobileType[] = [
     homes: true,
     title: 'Home',
     link: '/home/electronic',
-    home_pages: [
-      {
-        id:1,
-        title:'Electronics',
-        img:'/assets/img/menu/menu-home-1.jpg',
-        link:'/home/electronic'
-      },
-      {
-        id:2,
-        title:'Fashion',
-        img:'/assets/img/menu/menu-home-2.jpg',
-        link:'/home/fashion'
-      },
-      {
-        id:3,
-        title:'Beauty',
-        img:'/assets/img/menu/menu-home-3.jpg',
-        link:'/home/beauty'
-      },
-      {
-        id:4,
-        title:'Jewelry',
-        img:'/assets/img/menu/menu-home-4.jpg',
-        link:'/home/jewelry'
-      }
-    ]
+
   },
   {
     id: 2,

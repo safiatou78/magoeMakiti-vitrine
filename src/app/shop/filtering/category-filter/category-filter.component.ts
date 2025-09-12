@@ -29,7 +29,7 @@ export class CategoryFilterComponent implements OnInit {
     this.categoryService.getCategories().subscribe({
       next: (categories: ICategory[]) => {
         this.categoryData = categories.filter(c => c.productType === 'electronics'); // si tu veux filtrer
-        console.log('Catégories récupérées :', this.categoryData);
+       
       },
       error: (err) => console.error('Erreur récupération catégories', err)
     });
